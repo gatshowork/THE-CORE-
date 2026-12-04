@@ -1,0 +1,24 @@
+{
+  "player_xp": 0,
+  "guardian_fragments": 0,
+  "quest_title": "THE AWAKENING",
+  "quest_objective": "Talk to the Village Elder",
+  "quest_active": true,
+  "quest_completed": false,
+  "mission_bonus_awarded": false,
+  "drukma_awake": false,
+  "shrine_activated": false,
+  "unlocked_locations": [
+    "CPU Dzong"
+  ],
+  "drukma_seen_zones": [],
+  "current_scene": "village",
+  "player_x": 827,
+  "player_y": 503,
+  "player_direction": "right",
+  "story_state": {
+    "memory_fragments": [],
+    "journal_entries": [],
+    "story_flags": {}
+  }
+}

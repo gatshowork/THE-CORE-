@@ -1,0 +1,5 @@
+# Old generated builds and archives
+docs/web/
+docs/computercore.tar.gz
+*.apk
+*.tar.gz
